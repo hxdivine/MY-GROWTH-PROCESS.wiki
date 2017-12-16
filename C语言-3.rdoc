@@ -1,0 +1,28 @@
+//字符比较大小
+#include <stdio.h>
+void swap(char *,char *);    //可删
+void swap(char *x,char *y)
+{
+    char t;
+    t=*x;
+    *x=*y;
+    *y=t;
+}
+void main()
+{
+    char a,b,c;
+    char *p1,*p2,*p3;
+    p1=&a;
+    p2=&b;
+    p3=&c;
+    scanf("%c%c%c",p1,p2,p3);
+    printf("a=%c,b=%c,c=%c\n",*p1,*p2,*p3);
+    if(a>b)
+        swap(p1,p2);
+    if(b>c)
+        swap(p2,p3);
+    if(a>b)
+        swap(p1,p2);
+    printf("A=%c, B=%c, C=%c\n",*p1,*p2,*p3);
+
+}
